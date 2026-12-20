@@ -51,7 +51,7 @@ rank(O_MC) % This will fail
 Compound_M = [A P; zeros(3,4) S];
 Compound_C(3) = 1;
 O_MC = obsv(Compound_M,Compound_C);
-rank(O_MC) % This won't fail (Full rank) well... unless \omega = 0, which means the signal is just constant for sine and cos
+rank(O_MC) % This won't fail (Full rank) well... unless \omega = 0.
 
 %% B1
 % Got to do this or else latex does not render 
