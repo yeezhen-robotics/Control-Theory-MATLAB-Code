@@ -41,6 +41,8 @@ The cart position $s(t)$ is made to track a sinusoidal reference $d_2(t) = \alph
 ## AI Disclosure
 This Readme.md file was partially AI Generated (Claude Sonnet 5.5) to explain the repository for my own book-keeping and future reference.
 
+---
+
 ## Reference
  
 G. Scarciotti, *Notes on Tracking and Regulation*, Control Engineering, Imperial College London, 2026 (based on a document by A. Astolfi).
