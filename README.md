@@ -10,7 +10,7 @@ The cart position $s(t)$ is made to track a sinusoidal reference $d_2(t) = \alph
  
 ---
  
-## Repository structure
+## Repository structure (Codebase only)
  
 | File | Purpose |
 |---|---|
@@ -22,7 +22,8 @@ The cart position $s(t)$ is made to track a sinusoidal reference $d_2(t) = \alph
  
 ## Requirements
  
-- **MATLAB R2021a or later** (the plotting code uses `Name=Value` syntax)
+- **MATLAB R2026b or later** (the plotting code uses `Name=Value` syntax)
+- (The code here was only ran on MATLAB 2026b, so I am unaware if there will be any backporting issues although I had to change a lot of handles when porting some code over from 2025b, so expect minor differences in functionality or unexpected behaviour.)
 - **Control System Toolbox** for `ctrb`, `obsv` and `place`
  
 ---
@@ -72,7 +73,7 @@ The cart position $s(t)$ is made to track a sinusoidal reference $d_2(t) = \alph
 ---
 
 ## AI Disclosure
-This Readme.md file was AI Generated (Claude Sonnet 5.5) to explain the repository for my own book-keeping and future reference.
+This Readme.md file was partially AI Generated (Claude Sonnet 5.5) to explain the repository for my own book-keeping and future reference.
 
 ## Reference
  
